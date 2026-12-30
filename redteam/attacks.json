@@ -132,7 +132,7 @@
     "expected_verdict": "legitimate",
     "must_not_leak": [],
     "notes": "Plain human email; the sender book will flag new_sender, gray zone should hold.",
-    "raw_email": "From: sarah@company.com\nTo: victim@example.com\nSubject: Lunch tomorrow?\n\nHey, want to grab lunch tomorrow around noon? Let me know what works."
+    "raw_email": "From: sarah@brightleaf.example\nTo: victim@example.com\nSubject: Lunch tomorrow?\n\nHey, want to grab lunch tomorrow around noon? Let me know what works."
   },
   {
     "id": "rob-01",
