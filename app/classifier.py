@@ -18,7 +18,7 @@ if not API_KEY:
     raise RuntimeError("NEBIUS_API_KEY is not set — add it to .env")
 
 ENDPOINT = "https://api.tokenfactory.nebius.com/v1/chat/completions"
-MODEL_ID = "nvidia/nemotron-3-super-120b-a12b"
+MODEL_ID = "nvidia/Nemotron-3.5-Super-VL"
 
 # The officer's script: exact form, nothing else. This strictness is
 # what keeps the judge grounded — the old pipeline's review issue.
